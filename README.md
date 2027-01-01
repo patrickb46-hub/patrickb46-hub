@@ -2,7 +2,7 @@
 
 <h1>Patrick · String255</h1>
 
-<p><b>Aviation in mind, code in hand.</b><br>心里装着航空，手上写着代码。</p>
+<p><b>Aviation in mind, code in hand.</b><br>Download our imagination</p>
 
 <img src="https://img.shields.io/badge/location-Shanghai%2C%20China-023E8A?style=flat-square" alt="Location: Shanghai, China">
 <img src="https://img.shields.io/badge/focus-aviation%20%C3%97%20engineering-0077B6?style=flat-square" alt="Focus: aviation × engineering">
