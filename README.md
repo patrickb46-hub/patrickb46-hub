@@ -8,6 +8,7 @@
 <img src="https://img.shields.io/badge/focus-aviation%20%C3%97%20engineering-0077B6?style=flat-square" alt="Focus: aviation × engineering">
 <img src="https://img.shields.io/badge/stack-Python%20%C2%B7%20JavaScript%20%C2%B7%20Swift-0096C7?style=flat-square" alt="Stack: Python · JavaScript · Swift">
 <img src="https://img.shields.io/badge/status-building%20%26%20learning-00B4D8?style=flat-square" alt="Status: building & learning">
+<a href="https://patrickb46-hub.github.io"><img src="https://img.shields.io/badge/website-patrickb46--hub.github.io-0B5FFF?style=flat-square" alt="Website: patrickb46-hub.github.io"></a>
 
 </div>
 
@@ -69,4 +70,6 @@
 
 <div align="center">
 <sub><code>String255</code> — one below overflow. · 一直在学，一直在造。</sub>
+<br>
+<sub><a href="https://patrickb46-hub.github.io">patrickb46-hub.github.io</a> · <a href="mailto:patrickb46@163.com">patrickb46@163.com</a> · <a href="https://github.com/patrickb46-hub">GitHub</a></sub>
 </div>
